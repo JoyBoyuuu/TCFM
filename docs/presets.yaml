@@ -1,0 +1,24 @@
+smoke:
+  train_examples: 32
+  valid_examples: 16
+  train_steps: 5
+  eval_prompts_per_split: 10
+  training_seeds: [42]
+  inference_seeds: [7001]
+  partition: dev
+main:
+  train_examples: 4096
+  valid_examples: 256
+  train_steps: 1000
+  eval_prompts_per_split: 500
+  training_seeds: [42, 1234, 2026]
+  inference_seeds: [7001]
+  partition: normal
+full:
+  train_examples: 4096
+  valid_examples: 256
+  train_steps: 2000
+  eval_prompts_per_split: all
+  training_seeds: [42, 1234, 2026]
+  inference_seeds: [7001, 7002, 7003]
+  partition: normal

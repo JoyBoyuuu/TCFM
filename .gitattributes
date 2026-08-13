@@ -1,0 +1,5 @@
+# Preserve released CSV bytes and their published checksums on every platform.
+data/manifests/*.csv -text
+results/reported/**/*.csv -text
+
+*.npy binary

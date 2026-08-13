@@ -1,0 +1,36 @@
+base:
+  trainable: []
+  objective: []
+  trainer: none
+cfm_full_flowhead:
+  trainable: [flowhead]
+  objective: [cfm]
+  trainer: cached
+tcfm_adapter:
+  trainable: [flowhead_lora]
+  objective: [cfm, trajectory, boundary]
+  trainer: cached
+tcfm_full_flowhead:
+  trainable: [flowhead]
+  objective: [cfm, trajectory, boundary]
+  trainer: cached
+tcfm_last1:
+  trainable: [flowhead, transformer_last_1, semantic_predictor]
+  objective: [cfm, trajectory, boundary, semantic_ce, semantic_kl]
+  trainer: end_to_end
+tcfm_last2:
+  trainable: [flowhead, transformer_last_2, semantic_predictor]
+  objective: [cfm, trajectory, boundary, semantic_ce, semantic_kl]
+  trainer: end_to_end
+tcfm_last2_ce_only:
+  trainable: [flowhead, transformer_last_2, semantic_predictor]
+  objective: [cfm, trajectory, boundary, semantic_ce]
+  trainer: end_to_end
+tcfm_last4:
+  trainable: [flowhead, transformer_last_4, semantic_predictor]
+  objective: [cfm, trajectory, boundary, semantic_ce, semantic_kl]
+  trainer: end_to_end
+tcfm_full_transformer:
+  trainable: [flowhead, transformer_all, semantic_predictor]
+  objective: [cfm, trajectory, boundary, semantic_ce, semantic_kl]
+  trainer: end_to_end

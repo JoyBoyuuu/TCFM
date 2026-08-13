@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: Temporal-Coupled Flow Matching for Speech Continuation
+message: Please cite both TCFM and Flow-SLM when using this implementation.
+type: software
+authors:
+  - family-names: Shih
+    given-names: Ryan
+repository-code: https://github.com/JoyBoyuuu/TCFM
+date-released: 2026-08-13
+preferred-citation:
+  type: thesis
+  title: Temporal-Coupled Flow Matching for Speech Continuation
+  authors:
+    - family-names: Shih
+      given-names: Ryan
+  year: 2026

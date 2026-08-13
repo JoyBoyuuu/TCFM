@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environments and caches
+.venv*/
+env/
+cache/
+.cache/
+wandb/
+lightning_logs/
+
+# Large or generated research artifacts
+checkpoints/
+artifacts/
+runs/
+outputs/
+logs/
+external_data/
+data/torchaudio/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.wav
+*.flac
+*.mp3
+*.npz
+
+# Slurm and local configuration
+slurm-*.out
+*.jobid
+.cluster.env
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
+*~

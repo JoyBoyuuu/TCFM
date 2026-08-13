@@ -1,0 +1,19 @@
+{
+  "samples": 123225,
+  "methods": [
+    "base",
+    "cfm_full_flowhead",
+    "tcfm_adapter",
+    "tcfm_full_flowhead",
+    "tcfm_full_transformer",
+    "tcfm_last1",
+    "tcfm_last2",
+    "tcfm_last2_ce_only",
+    "tcfm_last4"
+  ],
+  "splits": [
+    "test_clean",
+    "test_other"
+  ],
+  "metric_count": 236
+}
