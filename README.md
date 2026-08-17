@@ -168,6 +168,28 @@ Expected checkpoint path:
 checkpoints/flow_slm_1b_extended.bin
 ```
 
+The three formally evaluated TCFM FlowHead adapters are available on
+[Hugging Face](https://huggingface.co/JoyBoyuuu/TCFM-Flow-SLM-1B-Extended).
+They are lightweight inference-only weights and still require the
+Flow-SLM 1B-extended base checkpoint above. Download the recommended seed-42
+adapter with:
+
+```bash
+python - <<'PY'
+from huggingface_hub import hf_hub_download
+
+path = hf_hub_download(
+    repo_id="JoyBoyuuu/TCFM-Flow-SLM-1B-Extended",
+    filename="tcfm_adapter_seed_42.pt",
+    local_dir="checkpoints/tcfm",
+)
+print(path)
+PY
+```
+
+The Hub repository also provides seeds 1234 and 2026 plus a manifest with
+SHA-256 checksums and exact best-validation steps.
+
 Whisper weights are cached separately on first evaluation:
 
 ```bash
