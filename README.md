@@ -170,6 +170,8 @@ checkpoints/flow_slm_1b_extended.bin
 
 The three formally evaluated TCFM FlowHead adapters are available on
 [Hugging Face](https://huggingface.co/JoyBoyuuu/TCFM-Flow-SLM-1B-Extended).
+An identical, checksum-verified copy is maintained under the
+[NYCU-MLLab account](https://huggingface.co/NYCU-MLLab/TCFM-Flow-SLM-1B-Extended).
 They are lightweight inference-only weights and still require the
 Flow-SLM 1B-extended base checkpoint above. Download the recommended seed-42
 adapter with:
