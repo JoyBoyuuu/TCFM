@@ -169,9 +169,9 @@ checkpoints/flow_slm_1b_extended.bin
 ```
 
 The three formally evaluated TCFM FlowHead adapters are available on
-[Hugging Face](https://huggingface.co/JoyBoyuuu/TCFM-Flow-SLM-1B-Extended).
+[Hugging Face](https://huggingface.co/JoyBoyuuu/Temporal-Coupled-Flow-Matching-for-Speech-Continuation).
 An identical, checksum-verified copy is maintained under the
-[NYCU-MLLab account](https://huggingface.co/NYCU-MLLab/TCFM-Flow-SLM-1B-Extended).
+[NYCU-MLLab account](https://huggingface.co/NYCU-MLLab/Temporal-Coupled-Flow-Matching-for-Speech-Continuation).
 They are lightweight inference-only weights and still require the
 Flow-SLM 1B-extended base checkpoint above. Download the recommended seed-42
 adapter with:
@@ -181,7 +181,7 @@ python - <<'PY'
 from huggingface_hub import hf_hub_download
 
 path = hf_hub_download(
-    repo_id="JoyBoyuuu/TCFM-Flow-SLM-1B-Extended",
+    repo_id="JoyBoyuuu/Temporal-Coupled-Flow-Matching-for-Speech-Continuation",
     filename="tcfm_adapter_seed_42.pt",
     local_dir="checkpoints/tcfm",
 )

@@ -13,7 +13,7 @@ datasets:
 - openslr/librispeech_asr
 ---
 
-# TCFM Flow-SLM 1B-Extended Adapters
+# Temporal-Coupled Flow Matching for Speech Continuation
 
 This repository contains the three formally evaluated
 **Temporal-Coupled Flow Matching (TCFM)** FlowHead adapters for speech
@@ -79,7 +79,7 @@ Download one adapter:
 from huggingface_hub import hf_hub_download
 
 adapter = hf_hub_download(
-    repo_id="JoyBoyuuu/TCFM-Flow-SLM-1B-Extended",
+    repo_id="JoyBoyuuu/Temporal-Coupled-Flow-Matching-for-Speech-Continuation",
     filename="tcfm_adapter_seed_42.pt",
 )
 print(adapter)
